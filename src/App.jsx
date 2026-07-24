@@ -25,7 +25,9 @@ function App() {
     <>
       <Header />
 
-      <ClassList classes={classeList} bookClass={bookClass} />
+      <main>
+        <ClassList classes={classeList} bookClass={bookClass} />
+      </main>
 
       <Footer />
     </>

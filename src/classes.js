@@ -1,5 +1,5 @@
 
-//Array of objects required
+//Array of objects
 let classes = [
   {
     id: 1,
@@ -18,6 +18,12 @@ let classes = [
     name: "Muscles",
     trainer: "Adama Traore",
     slots: 2,
+  },
+  {
+    id: 4,
+    name: "Arms Work",
+    trainer: "Zlatan Ibrahimovic",
+    slots: 0,
   },
 ];
 
