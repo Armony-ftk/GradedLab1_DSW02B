@@ -11,6 +11,7 @@ function App() {
 
   useEffect(() => console.log("Class bookings updated."), [classeList]);
 
+  //Function helper for book button
   function bookClass(id) {
     const newClasses = classeList.map((theClass) => {
       if (theClass.id === id && theClass.slots > 0) {
